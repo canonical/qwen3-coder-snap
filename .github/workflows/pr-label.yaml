@@ -38,7 +38,7 @@ jobs:
                     "test-image-prompt": false
           },
           {
-                    "job-queue": "dgx-a100",
+                    "job-queue": "anbox-nvidia-amd64",
                     "provision-data": "distro: noble",
                     "install-nvidia-driver-version": 595,
                     "select-engine": "nvidia-gpu",
